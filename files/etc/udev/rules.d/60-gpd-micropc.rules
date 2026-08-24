@@ -1,0 +1,5 @@
+# GPD MicroPC first gen RS-232 (DB9) is the ACPI 8250 port on ttyS1.
+KERNEL=="ttyS1", SUBSYSTEM=="tty", SYMLINK+="ttyGPD-RS232", GROUP="uucp", MODE="0660"
+
+# Quectel MBIM modem (2c7c:6005): keep it from USB-autosuspend disconnects.
+ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="2c7c", ATTR{idProduct}=="6005", TEST=="power/control", ATTR{power/control}="on"

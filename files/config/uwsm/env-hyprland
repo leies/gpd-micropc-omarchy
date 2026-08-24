@@ -1,0 +1,4 @@
+# GPD MicroPC (Gemini Lake DSI, rotated): Y-tiled CCS modifiers glitch when
+# Hyprland damages the scene (caret blink, typing). Linear buffers only.
+export AQ_NO_MODIFIERS=1
+export INTEL_DEBUG=norbc
